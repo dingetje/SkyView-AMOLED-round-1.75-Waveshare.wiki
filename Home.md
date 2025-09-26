@@ -6,6 +6,7 @@ This project targets a similar board by Waveshare: [https://www.waveshare.com/wi
 
 The first two releases are available in the **binaries** folder. Let me know if there are any issues.
 
+# Look out!
 Remember, FLARM is just a tool, it can never replace proper look-out! See-and-avoid.
 Fly Safe!
 
